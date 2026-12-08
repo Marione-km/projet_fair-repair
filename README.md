@@ -22,7 +22,7 @@ Plateforme web de mise en relation entre cyclistes et réparateurs de vélos (d�
 
 1. 📥 Cloner le dépôt dans le dossier web d'AMPPS (`www/`) :
    ```bash
-   git clone <url-de-ton-depot> FairRepair
+   git clone https://github.com/Marione-km/projet_fair-repair.git 
    ```
 2. 🛢️ Importer la base de données MySQL dans phpMyAdmin et vérifier les identifiants de connexion dans la configuration PDO.
 3. 📂 Vérifier que la bibliothèque **FPDF** est bien présente dans le dossier `lib/`.
